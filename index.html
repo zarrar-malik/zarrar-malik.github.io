@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Zarrar's Portfolio</title>
+  <meta
+    name="description"
+    content="Zarrar Malik's data science portfolio, showcasing projects in data analysis, machine learning, and data visualization."
+  />
+
+  <meta property="og:title" content="Zarrar Malik — Data Science Portfolio" />
+  <meta
+    property="og:description"
+    content="Building intelligent data products across AI, APIs, cloud platforms, and analytics."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#top" class="brand" aria-label="Go to top">
+        <img
+          src="assets/logos/uchicago-seal.png"
+          alt="University of Chicago seal"
+          class="brand-seal"
+        />
+
+        <span class="brand-text">
+          <strong>Zarrar Malik</strong>
+          <small>Applied Data Science</small>
+        </span>
+      </a>
+
+      <button
+        class="menu-button"
+        id="menuButton"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        Menu
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#recognition">Certifications</a>
+        <a href="#contact">Reach Out</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+<section class="hero">
+  <div class="hero-copy reveal">
+    <p class="eyebrow internship-badge">
+      <span class="internship-pulse" aria-hidden="true">
+        <span class="internship-dot" aria-hidden="true"></span>
+      </span>
+      <span class="internship-badge-text">
+        Looking for Summer 2027 Internships
+      </span>
+    </p>
+    
+    
+    <h1>
+      Turning messy enterprise Data into scalable AI and intelligent Products.
+    </h1>
+
+    <p class="hero-text">
+      I’m an MS Applied Data Science student at the University of Chicago Data Science Institute on a Merit Scholarship with enterprise experience across data feeds, REST APIs, Snowflake, Databricks, AWS, Python automation, SQL analytics, Power BI, and AI.
+    </p>
+
+    <div class="hero-actions">
+      <a
+        href="#work"
+        class="button primary cta-primary"
+        aria-label="View Work, scroll to Selected Work section"
+      >
+        View Work <span class="cta-icon" aria-hidden="true">↗</span>
+      </a>
+
+      <a
+        href="assets/resume.pdf"
+        class="button secondary cta-secondary"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Download Resume PDF"
+      >
+        Download Resume <span class="cta-icon" aria-hidden="true">↓</span>
+      </a>
+
+      <a
+        href="https://www.linkedin.com/in/zarrar-malik-zm474/"
+        class="button secondary cta-secondary cta-linkedin"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="LinkedIn profile, opens in a new tab"
+      >
+        LinkedIn
+        <span class="cta-linkin-badge" aria-hidden="true">in</span>
+        <span class="cta-icon" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+
+  <aside class="profile-card reveal">
+    <img
+      src="assets/portrait/zarrar-portrait-editorial.jpg"
+      alt="Portrait of Zarrar Malik"
+    />
+
+    <div class="profile-meta">
+      <div>
+        <span>Currently</span>
+        <strong>MS Applied Data Science @ UChicago</strong>
+      </div>
+
+      <div>
+        <span>Experience</span>
+        <strong>S&amp;P Global (2+ yrs)</strong>
+      </div>
+
+      <div>
+        <span>Focus</span>
+        <strong>AI/ML · APIs · Cloud · Data Analytics</strong>
+      </div>
+    </div>
+  </aside>
+</section>
+
+    <!-- AFFILIATIONS -->
+    <section class="affiliations reveal" aria-label="Affiliations">
+      <p>Experience and education across</p>
+
+      <div class="logo-grid">
+        <article class="logo-card">
+          <img
+            src="assets/logos/sp-global.png"
+            alt="S&P Global logo"
+          />
+        </article>
+
+        <article class="logo-card">
+          <img
+            src="assets/logos/sp-global-energy.png"
+            alt="S&P Global Energy logo"
+          />
+        </article>
+
+        <article class="logo-card">
+          <img
+            src="assets/logos/uchicago.png"
+            alt="University of Chicago logo"
+          />
+        </article>
+
+        <article class="logo-card">
+          <img
+            src="assets/logos/uchicago-dsi.png"
+            alt="University of Chicago Data Science Institute logo"
+          />
+        </article>
+      </div>
+    </section>
+
+    <!-- METRICS -->
+    <section class="metrics reveal" aria-label="Portfolio highlights">
+      <div>
+        <strong>2+ yrs</strong>
+        <span>Enterprise data experience</span>
+      </div>
+
+      <div>
+        <strong>1200+</strong>
+        <span>Data packages automated</span>
+      </div>
+
+      <div>
+        <strong>70%</strong>
+        <span>False alert reduction</span>
+      </div>
+
+      <div>
+        <strong>2nd</strong>
+        <span>Company AI contest</span>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work">
+      <div class="section-intro reveal">
+        <span class="section-kicker">01 / Selected Work</span>
+        <h2>
+          SELECT * FROM projects;
+        </h2>
+      </div>
+
+      <div class="project-list">
+        <article class="project reveal">
+          <div class="project-info">
+            <span class="project-number">01</span>
+
+            <h3>
+              <a
+                href="https://github.com/zarrar-malik/Market-Sentiment-Analysis"
+                class="project-title-link"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Market Sentiment Analysis
+              </a>
+            </h3>
+
+            <p>
+              NLP dashboard analyzing financial news sentiment across stocks, including sentiment distribution, average sentiment by stock, and article trends over time.
+            </p>
+
+            <div class="tags">
+              <span>NLP</span>
+              <span>Python</span>
+              <span>Sentiment Analysis</span>
+              <span>Finance</span>
+              <span>Dashboards</span>
+            </div>
+          </div>
+
+          <a
+            href="https://github.com/zarrar-malik/Market-Sentiment-Analysis"
+            class="project-image-wrap"
+            aria-label="View Market Sentiment Analysis project"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img
+              src="assets/projects/market-sentiment-analysis-portfolio-preview.png"
+              alt="Market Sentiment Analysis dashboard screenshot"
+            />
+          </a>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-info">
+            <span class="project-number">02</span>
+
+            <h3>
+              <a
+                href="https://github.com/zarrar-malik/pop-song-sadness-dash"
+                class="project-title-link"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Pop Song Sadness Dash
+              </a>
+            </h3>
+
+            <p>
+              Interactive Dash data story analyzing Billboard audio features over time, with a focus on valence, happiness, and long-term pop music mood trends.
+            </p>
+
+            <div class="tags">
+              <span>Dash</span>
+              <span>Plotly</span>
+              <span>Pandas</span>
+              <span>Time Series</span>
+              <span>Data Storytelling</span>
+            </div>
+          </div>
+
+          <a
+            href="https://github.com/zarrar-malik/pop-song-sadness-dash"
+            class="project-image-wrap"
+            aria-label="View Pop Song Sadness Dash project"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img
+              src="assets/projects/pop-song-sadness-dash-portfolio-preview.png"
+              alt="Pop Song Sadness Dash screenshot"
+            />
+          </a>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-info">
+            <span class="project-number">03</span>
+
+            <h3>
+              <a
+                href="https://github.com/zarrar-malik/Chicago-Air-Quality-Analysis"
+                class="project-title-link"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Chicago Air Quality Analysis
+              </a>
+            </h3>
+
+            <p>
+              Environmental analytics project studying pollutant trends, seasonal concentration patterns, monthly PM2.5 distributions, and pollutant correlations.
+            </p>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>Environmental Data</span>
+              <span>Visualization</span>
+              <span>Correlation Analysis</span>
+            </div>
+          </div>
+
+          <a
+            href="https://github.com/zarrar-malik/Chicago-Air-Quality-Analysis"
+            class="project-image-wrap"
+            aria-label="View Chicago Air Quality Analysis project"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img
+              src="assets/projects/chicago-air-quality-analysis-portfolio-preview.png"
+              alt="Chicago Air Quality Analysis dashboard screenshot"
+            />
+          </a>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-info">
+            <span class="project-number">04</span>
+
+            <h3>
+              <a
+                href="https://github.com/zarrar-malik/Chicago-Crime-Data-Analysis"
+                class="project-title-link"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Chicago Crime Data Analysis
+              </a>
+            </h3>
+
+            <p>
+              Geospatial analysis of Chicago crime patterns using interactive mapping, clustered incident markers, and crime-type visual categorization.
+            </p>
+
+            <div class="tags">
+              <span>Geospatial Analysis</span>
+              <span>Mapping</span>
+              <span>Public Data</span>
+              <span>EDA</span>
+            </div>
+          </div>
+
+          <a
+            href="https://github.com/zarrar-malik/Chicago-Crime-Data-Analysis"
+            class="project-image-wrap"
+            aria-label="View Chicago Crime Data Analysis project"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img
+              src="assets/projects/chicago-crime-data-analysis-portfolio-preview.png"
+              alt="Chicago Crime Data Analysis map screenshot"
+            />
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="statement-section reveal">
+      <p>
+        Teaching messy data to sit, stay and scale 😅
+      </p>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+  <div class="section-intro experience-intro reveal">
+    <span class="section-kicker">02 / Experience</span>
+
+    <div class="experience-intro-copy">
+      <h2>
+        Data systems, automation, cloud delivery, and client-facing technical support.
+      </h2>
+    </div>
+
+    <figure class="experience-photo-card">
+      <img
+        src="assets/experience/zarrar-speaking.jpg"
+        alt="Zarrar Malik speaking during a presentation"
+        loading="lazy"
+      />
+      <figcaption>Data, delivery, and client conversations.</figcaption>
+    </figure>
+  </div>
+
+      <div class="experience-list">
+        <article class="experience-item reveal">
+          <div class="experience-date">Dec 2025 — Present</div>
+
+          <div class="experience-content">
+            <h3>Datafeed Specialist — S&amp;P Global</h3>
+
+            <p>
+              Supporting enterprise clients integrating commodity and energy datasets through REST APIs, Snowflake, Databricks, AWS, and data lake environments.
+            </p>
+
+            <ul>
+              <li>Build Python scripts and sample integrations for onboarding and data consumption.</li>
+              <li>Troubleshoot authentication, OData queries, permissions, endpoint configuration, performance, and data completeness.</li>
+              <li>Explore AI/LLM use cases involving structured datasets and internal tooling.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item reveal">
+          <div class="experience-date">Jun 2024 — Dec 2025</div>
+
+          <div class="experience-content">
+            <h3>Associate — Data Feed — S&amp;P Global</h3>
+
+            <p>
+              Worked across Python automation, SQL Server monitoring, AWS migration readiness, dashboards, and new hire training.
+            </p>
+
+            <ul>
+              <li>Developed Python monitoring scripts for 1200+ data packages, reducing false alerts by 70%.</li>
+              <li>Automated server/FTP connections and email alerts for real-time operational monitoring.</li>
+              <li>Built an award-winning chatbot for centralized knowledge access.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- RECOGNITION -->
+<section class="section" id="recognition">
+  <div class="section-intro reveal">
+    <span class="section-kicker">03 / Credentials &amp; Recognition</span>
+    <h2>
+      Credentials, recognition, and proof of momentum.
+    </h2>
+  </div>
+
+  <div class="credential-grid reveal">
+    <article class="credential-card">
+      <div class="credential-media">
+        <img
+          src="assets/credentials/uchicago.png"
+          alt="University of Chicago credential thumbnail"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="credential-content">
+        <span>Education</span>
+        <h3>MS Applied Data Science</h3>
+        <p>University of Chicago Data Science Institute.</p>
+
+        <a
+          href="https://datascience.uchicago.edu/"
+          class="credential-link"
+          target="_blank"
+          rel="noreferrer"
+        >
+          View Program ↗
+        </a>
+      </div>
+    </article>
+
+    <article class="credential-card">
+      <div class="credential-media">
+        <img
+          src="assets/credentials/sp-global-award.png"
+          alt="S&amp;P Global Essential Excellence Award credential thumbnail"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="credential-content">
+        <span>Award</span>
+        <h3>Data and Research Essential Excellence Award</h3>
+        <p>S&amp;P Global recognition. Credential ID: 153706085.</p>
+
+        <a
+          href="https://badges.spglobal.com/db9a9dbb-fcee-4c64-a821-37af052d156d#acc.6yiIRLbJ"
+          class="credential-link"
+          target="_blank"
+          rel="noreferrer"
+        >
+          View Award ↗
+        </a>
+      </div>
+    </article>
+
+    <article class="credential-card">
+      <div class="credential-media">
+        <img
+          src="assets/credentials/ibm-devops-cloud-agile.png"
+          alt="IBM DevOps Cloud and Agile Foundations credential thumbnail"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="credential-content">
+        <span>Certification</span>
+        <h3>DevOps, Cloud, and Agile Foundations</h3>
+        <p>IBM specialization. Credential ID: WRTOI0X5JU71.</p>
+
+        <a
+          href="https://www.coursera.org/account/accomplishments/specialization/WRTOI0X5JU71"
+          class="credential-link"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Verify ↗
+        </a>
+      </div>
+    </article>
+
+    <article class="credential-card">
+      <div class="credential-media">
+        <img
+          src="assets/credentials/power-bi.png"
+          alt="DataCamp Power BI credential thumbnail"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="credential-content">
+        <span>Certification</span>
+        <h3>Data Analyst in Power BI</h3>
+        <p>DataCamp track completion. Credential ID: #615,266.</p>
+
+        <a
+          href="https://www.datacamp.com/completed/statement-of-accomplishment/track/a06f42e948ee352b503ba77da719027d3044e14f"
+          class="credential-link"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Verify ↗
+        </a>
+      </div>
+    </article>
+
+    <article class="credential-card">
+      <div class="credential-media">
+        <img
+          src="assets/credentials/genai-practitioner.png"
+          alt="LLM and GenAI Business Practitioner credential thumbnail"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="credential-content">
+        <span>Certification</span>
+        <h3>LLM/GenAI Business Practitioner</h3>
+        <p>S&amp;P Global GenAI credential. Credential ID: 125446739.</p>
+
+        <a
+          href="https://badges.spglobal.com/e4aeb081-d1b7-4407-9a81-893ef14801df#acc.FrHqe7Yo"
+          class="credential-link"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Verify ↗
+        </a>
+      </div>
+    </article>
+
+    <article class="credential-card">
+      <div class="credential-media">
+        <img
+          src="assets/credentials/google-data-analytics.png"
+          alt="Google Data Analytics Specialization credential thumbnail"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="credential-content">
+        <span>Certification</span>
+        <h3>Data Analytics Specialization</h3>
+        <p>Google / Coursera specialization. Credential ID: NGD7U9NLT2JX.</p>
+
+        <a
+          href="https://www.coursera.org/account/accomplishments/specialization/certificate/NGD7U9NLT2JX"
+          class="credential-link"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Verify ↗
+        </a>
+      </div>
+    </article>
+
+    <article class="credential-card">
+      <div class="credential-media">
+        <img
+          src="assets/credentials/ibm-python-data-science.png"
+          alt="IBM Python for Data Science AI and Development credential thumbnail"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="credential-content">
+        <span>Certification</span>
+        <h3>Python for Data Science, AI &amp; Development</h3>
+        <p>IBM / Coursera credential. Credential ID: PZCB3XJW8BPJ.</p>
+
+        <a
+          href="https://www.coursera.org/account/accomplishments/verify/PZCB3XJW8BPJ"
+          class="credential-link"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Verify ↗
+        </a>
+      </div>
+    </article>
+
+    <article class="credential-card">
+      <div class="credential-media">
+        <img
+          src="assets/credentials/sql-data-science.png"
+          alt="SQL for Data Science credential thumbnail"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="credential-content">
+        <span>Certification</span>
+        <h3>SQL for Data Science</h3>
+        <p>University of California, Davis. Credential ID: X4WTC93G2E7H.</p>
+
+        <a
+          href="https://www.coursera.org/account/accomplishments/verify/X4WTC93G2E7H"
+          class="credential-link"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Verify ↗
+        </a>
+      </div>
+    </article>
+
+    <article class="credential-card">
+      <div class="credential-media">
+        <img
+          src="assets/credentials/udemy-python-az.png"
+          alt="Udemy Python A-Z credential thumbnail"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="credential-content">
+        <span>Certification</span>
+        <h3>Python A-Z™: Python for Data Science</h3>
+        <p>Udemy credential. ID: UC-4b0402fb-cf91-4413-854e-e2ca44a77104.</p>
+
+        <a
+          href="https://www.udemy.com/certificate/UC-4b0402fb-cf91-4413-854e-e2ca44a77104/"
+          class="credential-link"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Verify ↗
+        </a>
+      </div>
+    </article>
+
+    <article class="credential-card">
+      <div class="credential-media">
+        <img
+          src="assets/credentials/google-ai-essentials.png"
+          alt="Google AI Essentials credential thumbnail"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="credential-content">
+        <span>Certification</span>
+        <h3>Google AI Essentials</h3>
+        <p>Google / Coursera AI credential. Credential ID: YK2QXHDXJ4ZR.</p>
+
+        <a
+          href="https://www.coursera.org/account/accomplishments/specialization/YK2QXHDXJ4ZR"
+          class="credential-link"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Verify ↗
+        </a>
+      </div>
+    </article>
+  </div>
+</section>
+
+    <!-- PERSONAL / PETS -->
+    <section class="personal-section" id="personal">
+      <div class="personal-intro reveal">
+        <span class="section-kicker">Outside the datasets</span>
+
+        <h2>A small personal note.</h2>
+
+        <p>
+          When I’m not building dashboards, automation scripts, or AI tools, I’m usually spending time with Sally and Casper — the unofficial morale team behind this portfolio.
+        </p>
+      </div>
+
+      <div class="pet-grid reveal">
+        <article class="pet-card">
+          <img
+            src="assets/pets/sally.jpg"
+            alt="Sally, Zarrar's dog"
+          />
+          <div>
+            <h3>Sally</h3>
+            <p>Chief Walk Officer</p>
+          </div>
+        </article>
+
+        <article class="pet-card">
+          <img
+            src="assets/pets/casper.jpg"
+            alt="Casper, Zarrar's cat"
+          />
+          <div>
+            <h3>Casper</h3>
+            <p>Head of Keyboard Quality Control</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="contact-inner reveal">
+        <span class="section-kicker">04 / Contact</span>
+
+        <h2>Let’s build data products that actually work.</h2>
+
+        <p>
+          Available for Summer 2027 data science, AI, analytics engineering, and data product internships.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:zarrar@uchicago.edu">zarrar@uchicago.edu</a>
+          <a href="https://github.com/zarrar-malik" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/zarrar-malik-zm474/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="assets/resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Zarrar Malik</span>
+    <span>Designed and built with HTML, CSS, JavaScript, and GitHub Pages.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
