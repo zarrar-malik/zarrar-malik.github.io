@@ -35,7 +35,9 @@
 /* Base */
 /* ----------------------------- */
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
@@ -461,11 +463,6 @@ img {
 
 .button.cta-primary:hover {
   background: var(--charcoal);
-}
-
-.button.cta-secondary:hover {
-  background: rgba(255, 250, 240, 0.9);
-  border-color: rgba(16, 16, 16, 0.28);
 }
 
 .button.cta-secondary:hover {
@@ -1623,9 +1620,9 @@ img {
     transform: none;
   }
 
-    .hero .eyebrow.internship-badge::after {
-      animation: none !important;
-      opacity: 0 !important;
+  .hero .eyebrow.internship-badge::after {
+    animation: none !important;
+    opacity: 0 !important;
   }
 
   .internship-dot {
@@ -1780,13 +1777,6 @@ img {
 /* ----------------------------- */
 /* Final CSS Fixes */
 /* ----------------------------- */
-
-/* Fix CTA secondary hover text contrast */
-.button.cta-secondary:hover {
-  background: rgba(255, 250, 240, 0.9);
-  color: var(--ink);
-  border-color: rgba(16, 16, 16, 0.28);
-}
 
 /* Support both project title link class names */
 .project-title-link,
