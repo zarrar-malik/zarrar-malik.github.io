@@ -13,22 +13,38 @@ function setupMobileMenu() {
 
   if (!menuButton || !navLinks) return;
 
+  const desktopMediaQuery = window.matchMedia("(min-width: 701px)");
+
+  function isMenuOpen() {
+    return navLinks.classList.contains("open");
+  }
+
   function openMenu() {
     navLinks.classList.add("open");
     menuButton.textContent = "Close";
     menuButton.setAttribute("aria-expanded", "true");
+    menuButton.setAttribute("aria-label", "Close navigation");
   }
 
-  function closeMenu() {
+  function closeMenu({ returnFocus = false } = {}) {
+    if (!isMenuOpen()) return;
+
     navLinks.classList.remove("open");
     menuButton.textContent = "Menu";
     menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Open navigation");
+
+    if (returnFocus) {
+      menuButton.focus();
+    }
   }
 
   function toggleMenu() {
-    const isOpen = navLinks.classList.contains("open");
-    if (isOpen) closeMenu();
-    else openMenu();
+    if (isMenuOpen()) {
+      closeMenu();
+    } else {
+      openMenu();
+    }
   }
 
   menuButton.addEventListener("click", (event) => {
@@ -36,27 +52,48 @@ function setupMobileMenu() {
     toggleMenu();
   });
 
-  // Close after clicking a nav item
-  document.querySelectorAll(".nav-links a").forEach((link) => {
-    link.addEventListener("click", () => closeMenu());
+  /* Close the menu after selecting a navigation link. */
+  navLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      closeMenu();
+    });
   });
 
-  // Close when clicking outside
+  /* Close the menu when clicking outside it. */
   document.addEventListener("click", (event) => {
+    if (!isMenuOpen()) return;
+
     const target = event.target;
+
     if (!(target instanceof Node)) return;
 
-    const clickedOnMenuButton = menuButton.contains(target);
-    const clickedInsideNav = navLinks.contains(target);
+    const clickedMenuButton = menuButton.contains(target);
+    const clickedInsideNavigation = navLinks.contains(target);
 
-    if (!clickedInsideNav && !clickedOnMenuButton) {
+    if (!clickedMenuButton && !clickedInsideNavigation) {
       closeMenu();
     }
   });
 
+  /* Close the menu with Escape and return focus to the button. */
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") closeMenu();
+    if (event.key === "Escape" && isMenuOpen()) {
+      closeMenu({ returnFocus: true });
+    }
   });
+
+  /* Clear the mobile-menu state when moving to desktop width. */
+  function handleViewportChange(event) {
+    if (event.matches) {
+      closeMenu();
+    }
+  }
+
+  desktopMediaQuery.addEventListener("change", handleViewportChange);
+
+  /* Ensure the initial accessibility state matches the closed menu. */
+  menuButton.setAttribute("aria-expanded", "false");
+  menuButton.setAttribute("aria-label", "Open navigation");
 }
 
 /* ----------------------------- */
@@ -65,31 +102,45 @@ function setupMobileMenu() {
 
 function setupRevealAnimations() {
   const revealElements = document.querySelectorAll(".reveal");
+
   if (!revealElements.length) return;
 
   const prefersReducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
   ).matches;
 
-  // If reduced motion is enabled, CSS already sets .reveal to visible;
-  // we still explicitly add the class for consistency.
+  /*
+   * Immediately reveal content when reduced motion is enabled.
+   * The CSS also handles this, but adding the class keeps the
+   * document state consistent.
+   */
   if (prefersReducedMotion) {
-    revealElements.forEach((element) => element.classList.add("visible"));
+    revealElements.forEach((element) => {
+      element.classList.add("visible");
+    });
+
     return;
   }
 
+  /*
+   * Reveal everything when IntersectionObserver is unavailable.
+   * This prevents content from remaining hidden in older browsers.
+   */
   if (!("IntersectionObserver" in window)) {
-    revealElements.forEach((element) => element.classList.add("visible"));
+    revealElements.forEach((element) => {
+      element.classList.add("visible");
+    });
+
     return;
   }
 
   const revealObserver = new IntersectionObserver(
     (entries, observer) => {
       entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
-        }
+        if (!entry.isIntersecting) return;
+
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
       });
     },
     {
@@ -98,5 +149,7 @@ function setupRevealAnimations() {
     }
   );
 
-  revealElements.forEach((element) => revealObserver.observe(element));
+  revealElements.forEach((element) => {
+    revealObserver.observe(element);
+  });
 }
